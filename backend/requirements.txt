@@ -1,0 +1,25 @@
+# ==============================================================================
+# AI-First CRM — HCP Module — Backend Dependencies
+# Python 3.11+
+# ==============================================================================
+
+# --- Web framework ---
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+
+# --- Config / validation ---
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+
+# --- Database (SQLAlchemy + drivers) ---
+SQLAlchemy==2.0.36
+psycopg2-binary==2.9.10        # PostgreSQL driver
+PyMySQL==1.1.1                 # MySQL driver
+
+# --- LangGraph + LangChain + Groq ---
+langgraph==0.2.53
+langchain==0.3.9
+langchain-core==0.3.21
+langchain-groq==0.2.1
